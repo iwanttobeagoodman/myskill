@@ -1,0 +1,6 @@
+interface:
+  display_name: "Mobile Context Builder"
+  short_description: "Build compact graph_context action catalogs"
+  default_prompt: "Use $mobile-composite-task-context-builder to build a compact graph_context/action catalog from verified tasks and current app evidence."
+policy:
+  allow_implicit_invocation: true

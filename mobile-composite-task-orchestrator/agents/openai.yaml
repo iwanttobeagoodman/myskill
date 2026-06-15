@@ -1,0 +1,6 @@
+interface:
+  display_name: "Mobile Composite Orchestrator"
+  short_description: "Plan composite graph/task subagents"
+  default_prompt: "Use $mobile-composite-task-orchestrator to coordinate context-builder, graph-builder, and from-graph subagents for Android composite tasks."
+policy:
+  allow_implicit_invocation: true

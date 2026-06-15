@@ -1,0 +1,6 @@
+interface:
+  display_name: "Android Yangjianbin Runner"
+  short_description: "Start and verify local Android tasks"
+  default_prompt: "Use $android-yangjianbin-task-runner to start and verify a local android_tasks_yangjianbin task."
+policy:
+  allow_implicit_invocation: true

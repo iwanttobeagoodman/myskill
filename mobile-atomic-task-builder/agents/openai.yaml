@@ -1,0 +1,3 @@
+display_name: Mobile Atomic Task Builder
+short_description: Template-driven stable Android task creation.
+default_prompt: Use this skill to create simple atomic Android task definitions with reusable templates, existing initial-state targets, and deterministic storage checks.

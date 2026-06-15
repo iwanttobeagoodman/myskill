@@ -1,0 +1,3 @@
+display_name: Mobile Task Repair Context
+short_description: Recover atomic_docs/single_tasks context before repairing failed mobile rollout tasks.
+default_prompt: Use this skill to collect atomic docs, layer cache, app README, and generation rules before editing a failed verify_tasks/single task.
